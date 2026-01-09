@@ -1,0 +1,7 @@
+{
+  "name": "Mlengo",
+  "description": "A culturally-aware goal achievement platform for Nairobi residents, featuring AI coaching, milestone breakdowns, and community accountability.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
